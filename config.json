@@ -1,0 +1,14 @@
+{
+  "bot_names": {
+    "1": "XZY-AFK-1",
+    "2": "XZY-AFK-2",
+    "3": "XZY-AFK-3",
+    "4": "XZY-AFK-4",
+    "5": "XZY-AFK-5"
+  },
+  "default_port": 25565,
+  "reconnect": true,
+  "reconnect_initial_seconds": 5,
+  "reconnect_max_seconds": 5,
+  "movement_interval_seconds": 4
+}
