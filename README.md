@@ -23,8 +23,9 @@ The runtime uses a community Mineflayer 26.2 build. Compatibility depends on the
 ```bash
 sudo apt update
 sudo apt install -y python3 python3-venv python3-pip curl
-# Install Node.js 22+ for your OS
-cd ~/xafk/xzy_afk_bot
+apt install git -y
+git clone https://github.com/xzydip/xafk.git
+cd xafk
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
